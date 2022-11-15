@@ -1,8 +1,8 @@
 **React Js**
-* 1.React Js is a javascript library for building the rich user interfaces.
-* 1.React is a declartive,efficient.
-* 1.Using React Js we can create complex UI Options.
-* 1.React will efficiently update and render just the right components when your data changes.
+* React Js is a javascript library for building the rich user interfaces.
+* React is a declartive,efficient.
+* Using React Js we can create complex UI Options.
+* React will efficiently update and render just the right components when your data changes.
 
 Using React Native we are can develop mobile application
 
