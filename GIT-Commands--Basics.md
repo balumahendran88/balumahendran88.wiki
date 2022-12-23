@@ -26,4 +26,7 @@ Here are the Git commands which are being covered:
 * git pull
 * git stash
 
+Links to get all the info about the git commands
+
+
 
