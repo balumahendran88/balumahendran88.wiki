@@ -1,1 +1,1 @@
-Tailwind CSS
+[Tailwind CSS CheatSheet](https://tailwindcomponents.com/cheatsheet/)
