@@ -26,8 +26,8 @@ Here are the Git commands which are being covered:
 * git pull
 * git stash
 
-[Git commands URL](https://dzone.com/articles/top-20-git-commands-with-examples)
+1. [Git commands URL](https://dzone.com/articles/top-20-git-commands-with-examples)
 
-[GIT commands URL](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/)
+1. [GIT commands URL](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/)
 
 
