@@ -1,1 +1,1 @@
-Welcome to the balumahendran88 wiki!
+# **This page is mainly used for learning purpose**
