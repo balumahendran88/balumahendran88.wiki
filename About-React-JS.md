@@ -15,3 +15,7 @@
 
 **Bootstrap5 & React Js Responsive Website**
 * https://www.youtube.com/watch?v=-KjSWqdvPb8
+
+Links for learning React JS - **React Query**
+https://www.youtube.com/watch?v=SYXvHXOJzwc 
+https://www.youtube.com/watch?v=lLWfZL-Y8lM	
